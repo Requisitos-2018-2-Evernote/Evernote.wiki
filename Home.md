@@ -1,6 +1,5 @@
 Wiki da matéria Requisitos de Software da Universidade de Brasília - Faculdade Gama (UnB - FGA). Grupo Evernote - 2018/2
 
-Grupo Evernote:
 
 |Nome                             |Matrícula |GitHub                                      |e-mail                |
 |---------------------------------|----------|--------------------------------------------|----------------------|
