@@ -6,4 +6,4 @@ Grupo Evernote:
 |---------------------------------|----------|--------------------------------------------|----------------------|
 |Mateus Oliveira Patrício         |16/0015006|[@omateusp](https://github.com/omateusp)    |o.mateus.p@gmail.com  |
 |Marcelo Araújo dos Santos        |16/0035481|[@marcelo046](https://github.com/marcelo046)|marc3lo046@gmail.com  |
-|Marcelo Ferreira Magalhães Júnior|15/0138946|[@marrcelo](https://github.com/marrcelo)    |marcelof03@hotmail.com|
+|Marcelo F. Magalhães Júnior      |15/0138946|[@marrcelo](https://github.com/marrcelo)    |marcelof03@hotmail.com|
