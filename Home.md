@@ -6,4 +6,5 @@ Wiki da matéria Requisitos de Software da Universidade de Brasília - Faculdade
 |Mateus Oliveira Patrício         |16/0015006|[@omateusp](https://github.com/omateusp)    |o.mateus.p@gmail.com  |
 |Marcelo Araújo dos Santos        |16/0035481|[@marcelo046](https://github.com/marcelo046)|marc3lo046@gmail.com  |
 |Marcelo F. Magalhães Júnior      |15/0138946|[@marrcelo](https://github.com/marrcelo)    |marcelof03@hotmail.com|
-|Matheus Filipe F. Alves de Andrade|14/0155350|[@MatheusFilipe95](https://github.com/MatheusFilipe95)|mafieu666@hotmail.com|
+|Matheus Filipe F. Alves          |14/0155350|[@MatheusFilipe95](https://github.com/MatheusFilipe95)|mafieu666@hotmail.com|
+|Larissa Siqueira Sales          |16/0130883|[@larissa-sales](https://github.com/larissa-sales)|larissa.s.sales@outlook.com|
