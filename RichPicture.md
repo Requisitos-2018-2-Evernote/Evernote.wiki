@@ -1,0 +1,1 @@
+![RichPicture geral](https://i.imgur.com/HNQmlUb.png)
