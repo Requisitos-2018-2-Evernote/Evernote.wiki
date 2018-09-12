@@ -4,6 +4,7 @@
 |------|--------|-----------|-------|
 | 30/08/2018 | 1.0 | Criação do documento | Matheus Filipe |
 | 12/09/2018 | 1.1 | Adição de conceitos | Matheus Filipe |
+| 12/09/2018 | 1.2 | Adição de Rich Pictures | Matheus Filipe |
 
 
 ## Rich Picture
