@@ -2,4 +2,4 @@
 
 ## Pré-rastreabilidade
 ♦ [RichPicture](https://github.com/Requisitos-2018-2-Evernote/Evernote/wiki/RichPicture)
-♦ [RichPicture](https://github.com/Requisitos-2018-2-Evernote/Evernote/wiki/Argumenta%C3%A7%C3%A3o)
+♦ [Argumentação](https://github.com/Requisitos-2018-2-Evernote/Evernote/wiki/Argumenta%C3%A7%C3%A3o)
