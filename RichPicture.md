@@ -22,4 +22,7 @@ Será apresentado a seguir, alguns modelos de Rich Picture que tentam representa
 
 ### 1.3.1 Visão geral Evernote
 
-[Rich Picture geral 1.0](https://i.imgur.com/9jMq9Wu.jpg)
+* [Rich Picture geral 1.0](https://i.imgur.com/9jMq9Wu.jpg)
+* [Rich Picture geral 1.1](https://i.imgur.com/RIHuQF0.jpg)
+
+![Rich Picture geral 2.0](https://i.imgur.com/tA6cnnY.png)
