@@ -3,3 +3,15 @@
 | Data | Versão | Descrição | Autor |
 |------|--------|-----------|-------|
 | 30/08/2018 | 1.0 | Criação do Documento | Matheus Filipe |
+
+## Rich Picture
+
+## 1. Introdução
+
+### 1.1. Definição 
+
+Um dos aspectos vitais durante um projeto de produto de software é a elicitação de requisitos. A elicitação de requisitos nos permite reunir as características importantes que o projeto deverá ter para satisfazer o comprador do produto a ser desenvolvido(cliente). Durante a extração dos requisitos do projeto também é imprescindível que seja feita uma pré-rastreabilidade dos mesmos para que tanto os desenvolvedores do projeto quanto o cliente esteja ciente da origem de cada aspecto do produto, desse modo, é apresentado uma justificativa da presença de cada requisito. Uma das técnicas de pré-rastreabilidade e que será apresentada nesse tópico é denominada Rich Picture.
+
+### 1.2. Objetivo
+
+Será apresentado a seguir, alguns modelos de Rich Picture que tentam representar um panorama geral da aplicação [Evernote](https://evernote.com/intl/pt-br/) de diferentes pontos de vista compondo um grupo com tipos de usuário e suas relações e necessidades para com o software em análise.
