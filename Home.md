@@ -8,3 +8,4 @@ Wiki da matéria Requisitos de Software da Universidade de Brasília - Faculdade
 |Marcelo F. Magalhães Júnior      |15/0138946|[@marrcelo](https://github.com/marrcelo)    |marcelof03@hotmail.com|
 |Matheus Filipe F. Alves          |14/0155350|[@MatheusFilipe95](https://github.com/MatheusFilipe95)|mafieu666@hotmail.com|
 |Larissa Siqueira Sales          |16/0130883|[@larissa-sales](https://github.com/larissa-sales)|larissa.s.sales@outlook.com|
+|João Victor Lustosa Braz          |14/0146156|[@ritzare](https://github.com/ritzare)|joaovictor-fza@hotmail.com|
